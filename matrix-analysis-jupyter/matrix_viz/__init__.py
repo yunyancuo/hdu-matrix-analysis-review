@@ -1,0 +1,60 @@
+"""《矩阵分析》静谧墨蓝教学可视化、动态演示动画与交互实验引擎。"""
+
+from .theme import PALETTE, INK_BLUE_CMAP, INK_DIVERGING_CMAP, apply_theme, style_axes, notebook_css
+from .diagrams import generate_all_maps
+from .animations import (
+    anim_linear_transform,
+    anim_kernel_range,
+    anim_jordan_vs_diag,
+    anim_gram_schmidt,
+    anim_rayleigh_quotient,
+    anim_svd_geometry,
+    anim_lp_unit_balls,
+    anim_spectral_radius_convergence,
+    anim_matrix_exp_taylor,
+    anim_ode_phase_portrait,
+    anim_pseudoinverse_projection,
+    anim_kronecker_tiling,
+)
+from .interactive import (
+    interactive_linear_transform,
+    interactive_jordan_power,
+    interactive_rayleigh,
+    interactive_svd_compress,
+    interactive_lp_norm,
+    interactive_matrix_exp,
+    interactive_ode_system,
+    interactive_least_squares,
+    interactive_kronecker,
+)
+
+__all__ = [
+    "PALETTE",
+    "INK_BLUE_CMAP",
+    "INK_DIVERGING_CMAP",
+    "apply_theme",
+    "style_axes",
+    "notebook_css",
+    "generate_all_maps",
+    "anim_linear_transform",
+    "anim_kernel_range",
+    "anim_jordan_vs_diag",
+    "anim_gram_schmidt",
+    "anim_rayleigh_quotient",
+    "anim_svd_geometry",
+    "anim_lp_unit_balls",
+    "anim_spectral_radius_convergence",
+    "anim_matrix_exp_taylor",
+    "anim_ode_phase_portrait",
+    "anim_pseudoinverse_projection",
+    "anim_kronecker_tiling",
+    "interactive_linear_transform",
+    "interactive_jordan_power",
+    "interactive_rayleigh",
+    "interactive_svd_compress",
+    "interactive_lp_norm",
+    "interactive_matrix_exp",
+    "interactive_ode_system",
+    "interactive_least_squares",
+    "interactive_kronecker",
+]
