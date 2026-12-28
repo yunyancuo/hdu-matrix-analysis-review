@@ -77,6 +77,8 @@ def clean_markdown(text: str, filename: str) -> str:
         ("🔴 必考大题！", "（必考大题）"),
         ("🔴 必考大题", "（必考大题）"),
         ("🔴 必考工具", "（必考工具）"),
+        ("🔴 高频必考", "高频必考"),
+        ("🔴 必考（定义与基础证明）", "（必考：定义与基础证明）"),
         ("🔴 必考！", "（必考）"),
         ("🔴 必考", "（必考）"),
         ("🔴 绝对核心", "绝对核心"),
@@ -87,10 +89,12 @@ def clean_markdown(text: str, filename: str) -> str:
         ("🔴 高频考点", "（高频考点）"),
         ("🔴 高频", "（高频）"),
         ("🔴 证明必背！", "（证明必背）"),
+        ("🟡 求导核心", "求导核心"),
         ("🟡 中频应用", "中频应用"),
         ("🟡 中频考点", "（中频考点）"),
         ("🟡 证明高频", "（证明高频）"),
         ("🟢 延伸重点", "延伸重点"),
+        ("🟢 了解/考前可略", "（了解 / 考前可略）"),
         ("🟢 选学/进阶", "（选学 / 进阶）"),
         ("🟢 选学/机器学习常考", "（选学 / 进阶）"),
         ("🔥🔥 压轴必刷", "压轴必刷"),
@@ -878,7 +882,7 @@ def build_notebook(md_path: Path, out_path: Path) -> None:
 
 
 def main() -> None:
-    md_files = sorted(SRC_DIR.glob("*.md"))
+    md_files = sorted(SRC_DIR.glob("[0-9][0-9]_*.md"))
     for md in md_files:
         out = OUT_DIR / (md.stem + ".ipynb")
         build_notebook(md, out)
